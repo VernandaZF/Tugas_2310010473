@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ClothesForm</class>
+ <widget class="QWidget" name="ClothesForm">
+  <property name="windowTitle"><string>Pakaian</string></property>
+  <layout class="QVBoxLayout" name="rootLayout">
+   <item>
+    <widget class="QFrame" name="card">
+     <property name="frameShape"><enum>QFrame::StyledPanel</enum></property>
+     <property name="frameShadow"><enum>QFrame::Raised</enum></property>
+     <layout class="QVBoxLayout" name="cardLayout">
+      <item>
+       <layout class="QHBoxLayout" name="headerLayout">
+        <item>
+         <widget class="QLabel" name="lblTitle">
+          <property name="text"><string>Pakaian</string></property>
+          <property name="objectName"><string>titleLabel</string></property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="spacerHeader">
+          <property name="orientation"><enum>Qt::Horizontal</enum></property>
+          <property name="sizeHint" stdset="0">
+           <size><width>40</width><height>20</height></size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="actionLayout">
+          <item><widget class="QPushButton" name="btnAdd"><property name="text"><string>Tambah</string></property></widget></item>
+          <item><widget class="QPushButton" name="btnEdit"><property name="text"><string>Ubah</string></property></widget></item>
+          <item><widget class="QPushButton" name="btnDelete"><property name="text"><string>Hapus</string></property></widget></item>
+          <item><widget class="QPushButton" name="btnRefresh"><property name="text"><string>Segarkan</string></property></widget></item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QTableWidget" name="tableClothes"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
